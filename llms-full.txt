@@ -15,7 +15,7 @@ Resolves and generalizes Wójcik, Makuta, Bruzda, Augusiak (arXiv:2603.18193v3) 
 
 ## 2. Pillar II — Maximal-Cardinality Resolvable Quantum Latin Squares (T2a–T2d)
 Resolves open questions of Zhang & Cao (arXiv:2608.29201v2), breaking their t <= 2 barrier:
-- Theorem T2a (`prove_t2a`): General Trace-Spanning Maximal-Cardinality Theorem over any abstract finite field + two-frequency Fourier lift |psi_{x,y}> = q^{-1/2} sum_{z in F_q} zeta_p^{Tr(y*z + x*mu(z))} |z>. For every odd prime p >= 7, Megyesi's QR/NQR permutation gives maximal-cardinality ((p-5)/2)-RQLS(p) (first-ever t >= 3: 3-RQLS(11), 4-RQLS(13), 6-RQLS(17), 7-RQLS(19), ...).
+- Theorem T2a (`prove_t2a`): General Trace-Spanning Maximal-Cardinality Theorem over any abstract finite field + two-frequency Fourier lift |psi_{x,y}> = q^{-1/2} sum_{z in F_q} zeta_p^{Tr(y*z + x*mu(z))} |z>. For every odd prime p >= 7, Megyesi's QR/NQR permutation gives maximal-cardinality ((p-5)/2)-RQLS(p) (certified t >= 3 examples; orders 11 and 13 agree up to row negation with Ball and Simoens, arXiv:2607.12933v2: 3-RQLS(11), 4-RQLS(13), 6-RQLS(17), 7-RQLS(19), ...).
 - Theorem T2b (`prove_t2b`): Kernel-checked + zero-float C++20 Z[zeta_p] certified 2-RQLS(9) (6,561 pairs), 3-RQLS(11) (14,641 pairs), 4-RQLS(13) (28,561 pairs), char-2 3-RQLS(16) (65,536 pairs), and 6-RQLS(17) (83,521 pairs) — 198,820 pairs total, 0 off-diagonal collinear.
 - Theorem T2c (`prove_t2c`): Direct-product composite lifts: BOTH untwisted Q_1 x Q_2 (3-RQLS(143), 3-RQLS(176), zero twist) and unitary-twisted Q_1 x_D C_2 (3-RQLS(55) with explicit twistSep separation witness).
 - Theorem T2d (`prove_t2d`): Zero-gap F_8 obstruction: every orthomorphism of F_8 fixing 0 is F_2-linear (0/4,872 nonlinear permutations vs. 84 on F_7).
